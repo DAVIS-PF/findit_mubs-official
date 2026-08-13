@@ -1,0 +1,37 @@
+name: findit_mubs_app
+description: A Flutter app for FindIT MUBS
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5
+  firebase_core: ^2.12.0
+  firebase_auth: ^4.6.0
+  firebase_messaging: ^14.4.0
+  cloud_firestore: ^4.8.0
+  firebase_storage: ^11.1.0
+  image_picker: ^0.8.7+5
+  intl: ^0.18.0
+  flutter_map: ^4.0.0
+  latlong2: ^0.8.2
+  url_launcher: ^6.1.10
+  geolocator: ^9.0.2
+  google_sign_in: ^6.1.0
+  sqflite: ^2.2.8+4
+  flutter_local_notifications: ^13.0.0
+  flutter_image_compress: ^1.1.0
+  path_provider: ^2.0.14
+  geocoding: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
